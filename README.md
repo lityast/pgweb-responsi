@@ -29,9 +29,12 @@ Responsi Praktikum Pemrograman Geospasial: Web (PGWEB) TA 2026/2027 — Sarjana 
 - **Basemap:** OpenStreetMap contributors (via Leaflet JS).
 
 ## 4. Tangkapan Layar Komponen Penting
-- **Landing Page:** `![Landing Page MedPoint YK](assets/img/beranda.png)`
-- **Peta Interaktif / WebGIS:** `![Peta Interaktif MedPoint YK](assets/img/peta.png)`
-- **Tabel Data Fasilitas:** `![Tabel Data Fasilitas MedPoint YK](assets/img/tabel.png)`
+### Landing Page
+![Landing Page MedPoint YK](assets/img/beranda.png)
+### Peta Interaktif / WebGIS
+![Peta Interaktif MedPoint YK](assets/img/peta.png)
+### Tabel Data Fasilitas
+![Tabel Data Fasilitas MedPoint YK](assets/img/tabel.png)
 
 ## 5. Cara Menjalankan Secara Lokal
 1. Buka **XAMPP Control Panel**, lalu klik **Start** pada **Apache** dan **MySQL**.
