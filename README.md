@@ -1,7 +1,8 @@
 # MedPoint YK
 
 **WebGIS Tematik Persebaran Fasilitas Pelayanan Kesehatan di Kota Yogyakarta**  
-Responsi Praktikum Pemrograman Geospasial: Web (PGWEB) TA 2026/2027 — Sarjana Terapan Sistem Informasi Geografis, Departemen Teknologi Kebumian, Sekolah Vokasi, Universitas Gadjah Mada.
+Responsi Praktikum Pemrograman Geospasial: Web (PGWEB) TA 2026/2027 
+Sarjana Terapan Sistem Informasi Geografis, Departemen Teknologi Kebumian, Sekolah Vokasi, Universitas Gadjah Mada
 
 - **Nama:** (Lityastami Listyarni)
 - **NIM:** (25/569002/SV/27581)
