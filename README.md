@@ -30,11 +30,11 @@ Responsi Praktikum Pemrograman Geospasial: Web (PGWEB) TA 2026/2027 — Sarjana 
 
 ## 4. Tangkapan Layar Komponen Penting
 ### Landing Page
-![Landing Page MedPoint YK](assets/img/beranda.png)
+![Landing Page MedPoint YK](assets/img/Beranda.png)
 ### Peta Interaktif / WebGIS
-![Peta Interaktif MedPoint YK](assets/img/peta.png)
+![Peta Interaktif MedPoint YK](assets/mg/Peta.png)
 ### Tabel Data Fasilitas
-![Tabel Data Fasilitas MedPoint YK](assets/img/tabel.png)
+![Tabel Data Fasilitas MedPoint YK](assets/img/Tabel.png)
 
 ## 5. Cara Menjalankan Secara Lokal
 1. Buka **XAMPP Control Panel**, lalu klik **Start** pada **Apache** dan **MySQL**.
@@ -46,4 +46,4 @@ Responsi Praktikum Pemrograman Geospasial: Web (PGWEB) TA 2026/2027 — Sarjana 
    - Buat *style* baru dengan mengunggah/menempelkan `data/batasadmin_kec_yk.sld`.
    - Buat *store* vektor/Shapefile yang mengarah ke `data/batas admin kecamatan yk.shp`, lalu **Publish** layer `batas admin kecamatan yk`.
    - Pada tab **Publishing** layer tersebut, atur *default style* ke `batasadmin_kec_yk` (sesuai SLD), simpan, dan pastikan WMS aktif di `http://localhost:8080/geoserver/pgweb/wms`.
-5. Buka `http://localhost/pgweb-responsi/` di browser[cite: 2, 4, 6].
+5. Buka `http://localhost/pgweb-responsi/`.
