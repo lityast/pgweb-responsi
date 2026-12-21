@@ -47,4 +47,4 @@ Sarjana Terapan Sistem Informasi Geografis, Departemen Teknologi Kebumian, Sekol
    - Buat *style* baru dengan mengunggah/menempelkan `data/batasadmin_kec_yk.sld`.
    - Buat *store* vektor/Shapefile yang mengarah ke `data/batas admin kecamatan yk.shp`, lalu **Publish** layer `batas admin kecamatan yk`.
    - Pada tab **Publishing** layer tersebut, atur *default style* ke `batasadmin_kec_yk` (sesuai SLD), simpan, dan pastikan WMS aktif di `http://localhost:8080/geoserver/pgweb/wms`.
-5. Buka `http://localhost/pgweb-responsi/`.
+5. Buka `http://localhost/PGWEB_FASKESJOGJA/`.
